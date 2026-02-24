@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shree Tirupati Balaji Tours & Travels - Explore the Queen of Hills with Comfort & Trust. Premium tour packages in Darjeeling, Sikkim, Dooars and more.">
+<meta name="keywords" content="Darjeeling tours, Sikkim packages, Dooars jungle tour, Jhalong, Bindu, Dalgaon, Samsing, hill station travel, Gitesh Sharma tours">
+<meta name="author" content="Shree Tirupati Balaji Tours & Travels">
+<title>Shree Tirupati Balaji Tours & Travels | Darjeeling</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --deep-blue: #0d1b2a; --mid-blue: #1b3a5c; --pine-green: #2d5a3d;
+    --gold: #c9a84c; --gold-light: #e8c97a; --white: #ffffff;
+    --off-white: #f4f1eb; --text-dark: #1a1a2e; --text-grey: #5a6a7a;
+    --shadow: 0 8px 32px rgba(13,27,42,0.15); --shadow-hover: 0 16px 48px rgba(13,27,42,0.25);
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Poppins', sans-serif; color: var(--text-dark); background: var(--white); overflow-x: hidden; }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--deep-blue); }
+  ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    padding: 0 5%; display: flex; align-items: center; justify-content: space-between;
+    height: 70px; background: rgba(13,27,42,0.88); backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,168,76,0.2); transition: all 0.3s;
+  }
+  nav.scrolled { background: rgba(13,27,42,0.98); box-shadow: 0 4px 20px rgba(0,0,0,0.4); }
+  .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .nav-logo-icon { font-size: 1.8rem; }
+  .nav-logo-text span:first-child { display: block; font-size: 0.72rem; color: var(--gold); font-weight: 600; letter-spacing: 1px; text-transform: uppercase; }
+  .nav-logo-text span:last-child { display: block; font-size: 0.95rem; color: var(--white); font-weight: 700; }
+  .nav-links { display: flex; gap: 1.6rem; list-style: none; }
+  .nav-links a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.82rem; font-weight: 500; transition: color 0.3s; position: relative; }
+  .nav-links a::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: var(--gold); transition: width 0.3s; }
+  .nav-links a:hover { color: var(--gold-light); }
+  .nav-links a:hover::after { width: 100%; }
+  .nav-cta { background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: var(--deep-blue) !important; padding: 7px 18px; border-radius: 25px; font-weight: 700 !important; }
+  .nav-cta::after { display: none !important; }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 5px; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--white); border-radius: 2px; }
+  .mobile-menu { display: none; position: fixed; top: 70px; left: 0; right: 0; background: rgba(13,27,42,0.98); padding: 1.5rem 5%; border-bottom: 1px solid rgba(201,168,76,0.2); z-index: 999; flex-direction: column; gap: 0.8rem; }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.95rem; padding: 0.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.08); transition: color 0.3s; }
+  .mobile-menu a:hover { color: var(--gold-light); }
+
+  /* HERO */
+  #hero { position: relative; height: 100vh; min-height: 600px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .hero-bg { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13,27,42,0.3) 0%, rgba(13,27,42,0.55) 50%, rgba(13,27,42,0.8) 100%); }
+  .hero-mountains { position: absolute; inset: 0; background: linear-gradient(180deg, #1a3a5c 0%, #2a5f7a 8%, #3d7a6a 15%, #e8b87a 22%, #f5d08a 26%, #c4d4d8 30%, #a8c0cc 35%, #8baab8 42%, #6a8fa0 50%, #4a7285 58%, #2d5a6a 65%, #1e4a3a 72%, #152e22 80%, #0d1e16 90%, #0a1810 100%); z-index: 0; }
+  .hero-mountains-svg { position: absolute; bottom: 0; left: 0; right: 0; z-index: 1; }
+  .hero-sun { position: absolute; top: 18%; left: 50%; transform: translateX(-50%); width: 80px; height: 80px; z-index: 2; border-radius: 50%; background: radial-gradient(circle, #fff9c4 0%, #ffe082 30%, #ffb74d 60%, transparent 70%); box-shadow: 0 0 60px 30px rgba(255,224,130,0.3), 0 0 120px 60px rgba(255,183,77,0.15); animation: sunRise 3s ease-out forwards, sunPulse 4s 3s ease-in-out infinite; }
+  @keyframes sunRise { from { opacity: 0; transform: translateX(-50%) translateY(30px); } to { opacity: 1; transform: translateX(-50%) translateY(0); } }
+  @keyframes sunPulse { 0%,100% { box-shadow: 0 0 60px 30px rgba(255,224,130,0.3), 0 0 120px 60px rgba(255,183,77,0.15); } 50% { box-shadow: 0 0 80px 40px rgba(255,224,130,0.4), 0 0 160px 80px rgba(255,183,77,0.2); } }
+  .mist-layer { position: absolute; bottom: 25%; left: 0; right: 0; height: 120px; z-index: 3; background: linear-gradient(180deg, transparent 0%, rgba(232,238,243,0.15) 40%, rgba(232,238,243,0.25) 60%, transparent 100%); animation: mistFloat 8s ease-in-out infinite alternate; }
+  @keyframes mistFloat { from { transform: translateX(-10px); opacity: 0.6; } to { transform: translateX(10px); opacity: 1; } }
+  .prayer-flags { position: absolute; top: 30%; left: 0; right: 0; z-index: 4; display: flex; justify-content: center; animation: flagWave 3s ease-in-out infinite alternate; }
+  @keyframes flagWave { from { transform: skewX(-1deg); } to { transform: skewX(1deg); } }
+  .flag { width: 18px; height: 14px; margin: 0 1px; clip-path: polygon(0 0, 100% 0, 100% 80%, 50% 100%, 0 80%); }
+  .hero-content { position: relative; z-index: 10; text-align: center; padding: 0 5%; max-width: 900px; animation: heroFadeIn 1.2s ease-out 0.5s both; }
+  @keyframes heroFadeIn { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+  .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(201,168,76,0.15); border: 1px solid rgba(201,168,76,0.4); color: var(--gold-light); padding: 6px 18px; border-radius: 25px; font-size: 0.75rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 1.5rem; backdrop-filter: blur(4px); }
+  .hero-title { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5.5vw, 4rem); color: var(--white); font-weight: 700; line-height: 1.15; margin-bottom: 0.5rem; text-shadow: 0 2px 20px rgba(0,0,0,0.4); }
+  .hero-title span { color: var(--gold-light); }
+  .hero-subtitle { font-size: clamp(0.85rem, 2vw, 1.1rem); color: rgba(255,255,255,0.7); letter-spacing: 3px; text-transform: uppercase; font-weight: 400; margin-bottom: 0.8rem; }
+  .hero-tagline { font-size: clamp(1rem, 2.5vw, 1.4rem); color: rgba(255,255,255,0.9); font-style: italic; font-family: 'Playfair Display', serif; margin-bottom: 2.5rem; text-shadow: 0 1px 10px rgba(0,0,0,0.3); }
+  .hero-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn-primary { background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: var(--deep-blue); padding: 14px 32px; border-radius: 50px; font-weight: 700; font-size: 0.9rem; text-decoration: none; border: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s; box-shadow: 0 4px 20px rgba(201,168,76,0.35); }
+  .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(201,168,76,0.5); }
+  .btn-secondary { background: transparent; color: var(--white); padding: 14px 32px; border-radius: 50px; font-weight: 600; font-size: 0.9rem; text-decoration: none; border: 2px solid rgba(255,255,255,0.5); display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s; backdrop-filter: blur(4px); }
+  .btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: var(--white); transform: translateY(-3px); }
+  .hero-scroll { position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); z-index: 10; text-align: center; animation: bounce 2s ease-in-out infinite; }
+  .hero-scroll span { display: block; color: rgba(255,255,255,0.5); font-size: 0.7rem; letter-spacing: 2px; margin-bottom: 8px; }
+  .scroll-arrow { width: 24px; height: 24px; border-right: 2px solid rgba(255,255,255,0.5); border-bottom: 2px solid rgba(255,255,255,0.5); transform: rotate(45deg); margin: 0 auto; }
+  @keyframes bounce { 0%,100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(8px); } }
+
+  /* SECTIONS */
+  section { padding: 90px 5%; }
+  .section-label { display: inline-flex; align-items: center; gap: 8px; color: var(--gold); font-size: 0.75rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 0.8rem; }
+  .section-label::before, .section-label::after { content: ''; display: block; width: 30px; height: 1px; background: var(--gold); }
+  .section-title { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 4vw, 2.8rem); color: var(--deep-blue); font-weight: 700; line-height: 1.2; margin-bottom: 1rem; }
+  .section-title span { color: var(--pine-green); }
+  .section-subtitle { color: var(--text-grey); font-size: 1rem; line-height: 1.7; max-width: 600px; }
+
+  /* ABOUT */
+  #about { background: var(--off-white); }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; max-width: 1200px; margin: 0 auto; }
+  .about-visual-main { background: linear-gradient(135deg, var(--mid-blue) 0%, var(--pine-green) 100%); border-radius: 20px; padding: 3rem 2rem; text-align: center; color: var(--white); box-shadow: var(--shadow); position: relative; overflow: hidden; }
+  .about-visual-main::before { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(201,168,76,0.1) 0%, transparent 50%); }
+  .about-emoji-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+  .about-emoji-item { background: rgba(255,255,255,0.1); border-radius: 12px; padding: 1rem; font-size: 2rem; text-align: center; backdrop-filter: blur(4px); border: 1px solid rgba(255,255,255,0.15); transition: transform 0.3s; }
+  .about-emoji-item:hover { transform: scale(1.1); }
+  .about-emoji-item p { font-size: 0.65rem; color: rgba(255,255,255,0.8); margin-top: 4px; font-weight: 500; }
+  .about-badge-strip { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; margin-top: 1.5rem; }
+  .about-badge { background: rgba(201,168,76,0.2); border: 1px solid rgba(201,168,76,0.4); color: var(--gold-light); padding: 5px 14px; border-radius: 20px; font-size: 0.7rem; font-weight: 600; letter-spacing: 1px; }
+  .about-stats { background: var(--white); border-radius: 16px; padding: 1.2rem 1.5rem; box-shadow: var(--shadow); display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.5rem; }
+  .stat { text-align: center; }
+  .stat-num { font-size: 1.6rem; font-weight: 800; color: var(--deep-blue); line-height: 1; }
+  .stat-num span { color: var(--gold); }
+  .stat-lbl { font-size: 0.65rem; color: var(--text-grey); margin-top: 3px; font-weight: 500; }
+  .about-text .section-label { justify-content: flex-start; }
+  .about-text .section-label::before { display: none; }
+  .about-text p { color: var(--text-grey); line-height: 1.8; font-size: 0.95rem; margin-bottom: 1rem; }
+  .about-owner { display: flex; align-items: center; gap: 1rem; background: var(--white); border-radius: 14px; padding: 1rem 1.5rem; box-shadow: var(--shadow); margin-top: 1.5rem; border-left: 4px solid var(--gold); }
+  .owner-avatar { width: 56px; height: 56px; border-radius: 50%; background: linear-gradient(135deg, var(--mid-blue), var(--pine-green)); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; flex-shrink: 0; }
+  .owner-info h4 { font-size: 0.95rem; font-weight: 700; color: var(--deep-blue); }
+  .owner-info span { font-size: 0.75rem; color: var(--gold); font-weight: 600; }
+  .owner-info p { font-size: 0.8rem; color: var(--text-grey); margin-top: 2px; }
+
+  /* DESTINATIONS */
+  #destinations { background: var(--white); }
+  .dest-header { text-align: center; margin-bottom: 3rem; }
+  .dest-tabs { display: flex; justify-content: center; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 2.5rem; }
+  .dest-tab { padding: 8px 20px; border-radius: 30px; border: 2px solid rgba(13,27,42,0.15); background: transparent; color: var(--text-grey); font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: all 0.3s; font-family: 'Poppins', sans-serif; }
+  .dest-tab.active, .dest-tab:hover { background: var(--mid-blue); color: var(--white); border-color: var(--mid-blue); }
+  .dest-panel { display: none; }
+  .dest-panel.active { display: block; }
+  .dest-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1.2rem; max-width: 1200px; margin: 0 auto; }
+  .dest-card { border-radius: 16px; overflow: hidden; box-shadow: 0 4px 18px rgba(13,27,42,0.1); transition: all 0.35s; border: 1px solid rgba(13,27,42,0.07); background: var(--white); }
+  .dest-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); }
+  .dest-img { height: 120px; position: relative; overflow: hidden; }
+  .dest-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s; }
+  .dest-card:hover .dest-img img { transform: scale(1.07); }
+  .dest-img-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem; }
+  .dest-body { padding: 1rem; }
+  .dest-body h4 { font-size: 0.9rem; font-weight: 700; color: var(--deep-blue); margin-bottom: 3px; }
+  .dest-body p { font-size: 0.75rem; color: var(--text-grey); line-height: 1.5; }
+  .dest-tag { display: inline-block; margin-top: 0.5rem; background: var(--off-white); color: var(--pine-green); padding: 3px 10px; border-radius: 20px; font-size: 0.65rem; font-weight: 600; border: 1px solid rgba(45,90,61,0.2); }
+
+  /* SERVICES */
+  #services { background: var(--off-white); }
+  .services-header { text-align: center; margin-bottom: 3rem; }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; max-width: 1200px; margin: 0 auto; }
+  .service-card { background: var(--white); border-radius: 18px; padding: 2rem 1.5rem; text-align: center; box-shadow: 0 4px 24px rgba(13,27,42,0.08); border: 1px solid rgba(13,27,42,0.06); transition: all 0.35s; }
+  .service-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-hover); border-color: rgba(201,168,76,0.3); }
+  .service-icon { width: 70px; height: 70px; border-radius: 20px; margin: 0 auto 1.2rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; background: linear-gradient(135deg, var(--mid-blue), var(--pine-green)); box-shadow: 0 4px 15px rgba(13,27,42,0.2); transition: transform 0.35s; }
+  .service-card:hover .service-icon { transform: scale(1.1) rotate(5deg); }
+  .service-card h3 { font-size: 1rem; font-weight: 700; color: var(--deep-blue); margin-bottom: 0.6rem; }
+  .service-card p { font-size: 0.82rem; color: var(--text-grey); line-height: 1.6; }
+  .service-tag { display: inline-block; margin-top: 1rem; background: var(--off-white); color: var(--pine-green); padding: 4px 12px; border-radius: 20px; font-size: 0.7rem; font-weight: 600; border: 1px solid rgba(45,90,61,0.2); }
+
+  /* VEHICLES */
+  #vehicles { background: var(--white); }
+  .vehicles-header { text-align: center; margin-bottom: 3rem; }
+  .vehicles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; max-width: 1000px; margin: 0 auto; }
+  .vehicle-card { background: var(--white); border-radius: 20px; box-shadow: var(--shadow); overflow: hidden; border: 1px solid rgba(13,27,42,0.08); transition: all 0.35s; }
+  .vehicle-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-hover); }
+  .vehicle-top { padding: 2rem; text-align: center; }
+  .vehicle-emoji { font-size: 4rem; display: block; margin-bottom: 0.5rem; filter: drop-shadow(0 4px 8px rgba(0,0,0,0.15)); }
+  .vehicle-card h3 { font-size: 1.3rem; font-weight: 800; color: var(--white); margin-bottom: 0.2rem; }
+  .vehicle-type { font-size: 0.75rem; color: rgba(255,255,255,0.75); font-weight: 500; letter-spacing: 1px; text-transform: uppercase; }
+  .vehicle-body { padding: 1.5rem; }
+  .vehicle-specs { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin-bottom: 1.2rem; }
+  .spec-item { background: var(--off-white); border-radius: 10px; padding: 0.7rem; text-align: center; border: 1px solid rgba(13,27,42,0.06); }
+  .spec-icon { font-size: 1.1rem; display: block; margin-bottom: 3px; }
+  .spec-val { font-size: 0.75rem; font-weight: 700; color: var(--deep-blue); display: block; }
+  .spec-lbl { font-size: 0.62rem; color: var(--text-grey); }
+  .vehicle-features { list-style: none; margin-bottom: 1.2rem; }
+  .vehicle-features li { font-size: 0.8rem; color: var(--text-grey); padding: 4px 0; display: flex; align-items: center; gap: 7px; border-bottom: 1px solid rgba(13,27,42,0.05); }
+  .vehicle-features li:last-child { border: none; }
+  .vehicle-features li::before { content: '✓'; color: var(--pine-green); font-weight: 700; font-size: 0.85rem; }
+  .vehicle-badge { display: inline-block; padding: 5px 14px; border-radius: 20px; font-size: 0.7rem; font-weight: 700; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 1px; }
+  .vehicle-btn { width: 100%; padding: 11px; border-radius: 12px; color: var(--white); font-weight: 700; font-size: 0.85rem; border: none; cursor: pointer; text-decoration: none; display: block; text-align: center; transition: all 0.3s; }
+  .vehicle-btn:hover { opacity: 0.9; transform: translateY(-1px); }
+
+  /* WHY */
+  #why { background: linear-gradient(135deg, var(--deep-blue) 0%, var(--mid-blue) 50%, var(--pine-green) 100%); }
+  .why-header { text-align: center; margin-bottom: 3rem; }
+  .why-header .section-title { color: var(--white); }
+  .why-header .section-subtitle { color: rgba(255,255,255,0.7); }
+  .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; max-width: 1200px; margin: 0 auto; }
+  .why-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); border-radius: 18px; padding: 2rem 1.5rem; display: flex; flex-direction: column; align-items: center; text-align: center; backdrop-filter: blur(8px); transition: all 0.3s; }
+  .why-card:hover { background: rgba(255,255,255,0.12); border-color: rgba(201,168,76,0.4); transform: translateY(-5px); }
+  .why-icon { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, rgba(201,168,76,0.2), rgba(201,168,76,0.1)); border: 2px solid rgba(201,168,76,0.3); display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin-bottom: 1.2rem; transition: all 0.3s; }
+  .why-card:hover .why-icon { background: linear-gradient(135deg, rgba(201,168,76,0.35), rgba(201,168,76,0.2)); border-color: var(--gold); transform: scale(1.1); }
+  .why-card h3 { color: var(--white); font-size: 1rem; font-weight: 700; margin-bottom: 0.5rem; }
+  .why-card p { color: rgba(255,255,255,0.65); font-size: 0.82rem; line-height: 1.6; }
+
+  /* GALLERY */
+  #gallery { background: var(--deep-blue); padding: 90px 5%; }
+  .gallery-header { text-align: center; margin-bottom: 3rem; }
+  .gallery-header .section-title { color: var(--white); }
+  .gallery-header .section-subtitle { color: rgba(255,255,255,0.65); margin: 0 auto; }
+
+  /* --- GALLERY GRID --- */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 260px 260px;
+    gap: 14px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .gallery-item {
+    border-radius: 16px; overflow: hidden;
+    position: relative; cursor: pointer;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    transition: transform 0.35s, box-shadow 0.35s;
+  }
+  .gallery-item:hover { transform: scale(1.025); box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
+  /* Make first item span 2 cols */
+  .gallery-item:nth-child(1) { grid-column: 1 / 3; }
+  /* Make last item span 2 cols */
+  .gallery-item:nth-child(6) { grid-column: 2 / 4; }
+
+  .gallery-item img {
+    width: 100%; height: 100%;
+    object-fit: cover; object-position: center;
+    display: block;
+    transition: transform 0.5s;
+  }
+  .gallery-item:hover img { transform: scale(1.06); }
+
+  /* Fallback bg for broken images */
+  .gallery-item .img-fallback {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 4rem; z-index: 0;
+  }
+  .gallery-item img { position: relative; z-index: 1; }
+
+  .gallery-overlay {
+    position: absolute; inset: 0; z-index: 2;
+    background: linear-gradient(180deg, transparent 45%, rgba(13,27,42,0.88) 100%);
+    display: flex; align-items: flex-end; padding: 1.2rem 1.4rem;
+    opacity: 0; transition: opacity 0.3s;
+  }
+  .gallery-item:hover .gallery-overlay { opacity: 1; }
+  .gallery-overlay-text { }
+  .gallery-overlay-text h4 { color: var(--white); font-size: 0.95rem; font-weight: 700; margin-bottom: 2px; }
+  .gallery-overlay-text span { color: var(--gold-light); font-size: 0.75rem; font-weight: 500; }
+
+  /* Always-visible label bar */
+  .gallery-label {
+    position: absolute; bottom: 0; left: 0; right: 0; z-index: 3;
+    background: linear-gradient(0deg, rgba(13,27,42,0.82) 0%, transparent 100%);
+    padding: 1.2rem 1rem 0.8rem;
+    pointer-events: none;
+  }
+  .gallery-label h4 { color: var(--white); font-size: 0.88rem; font-weight: 700; }
+  .gallery-label span { color: var(--gold-light); font-size: 0.72rem; }
+
+  /* TESTIMONIALS */
+  #testimonials { background: var(--off-white); }
+  .test-header { text-align: center; margin-bottom: 3rem; }
+  .test-slider { position: relative; max-width: 900px; margin: 0 auto; overflow: hidden; }
+  .test-track { display: flex; transition: transform 0.5s ease; }
+  .test-slide { min-width: 100%; padding: 0 1rem; }
+  .test-card { background: var(--white); border-radius: 20px; padding: 2.5rem; box-shadow: var(--shadow); border-top: 4px solid var(--gold); }
+  .test-quote { font-size: 3rem; color: var(--gold); line-height: 1; margin-bottom: 0.5rem; font-family: Georgia, serif; }
+  .test-text { color: var(--text-grey); line-height: 1.8; font-size: 0.95rem; margin-bottom: 1.5rem; font-style: italic; }
+  .test-author { display: flex; align-items: center; gap: 1rem; }
+  .test-avatar { width: 50px; height: 50px; border-radius: 50%; background: linear-gradient(135deg, var(--mid-blue), var(--pine-green)); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; }
+  .test-author-info h4 { font-size: 0.95rem; font-weight: 700; color: var(--deep-blue); }
+  .test-author-info span { font-size: 0.75rem; color: var(--text-grey); }
+  .test-stars { color: var(--gold); font-size: 0.9rem; margin-top: 2px; }
+  .test-controls { display: flex; justify-content: center; gap: 1rem; margin-top: 2rem; align-items: center; }
+  .test-btn { width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--gold); background: transparent; color: var(--gold); font-size: 1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s; }
+  .test-btn:hover { background: var(--gold); color: var(--white); }
+  .test-dots { display: flex; gap: 8px; }
+  .test-dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(201,168,76,0.3); cursor: pointer; transition: all 0.3s; border: none; }
+  .test-dot.active { background: var(--gold); width: 24px; border-radius: 4px; }
+
+  /* CONTACT */
+  #contact { background: var(--white); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; max-width: 1200px; margin: 0 auto; align-items: start; }
+  .contact-info > p { color: var(--text-grey); font-size: 0.9rem; line-height: 1.7; margin-bottom: 2rem; }
+  .contact-numbers { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem; }
+  .contact-num-card { background: var(--off-white); border-radius: 14px; padding: 1rem 1.2rem; display: flex; align-items: center; justify-content: space-between; border: 1px solid rgba(13,27,42,0.07); flex-wrap: wrap; gap: 0.8rem; transition: box-shadow 0.3s; }
+  .contact-num-card:hover { box-shadow: var(--shadow); }
+  .num-info { display: flex; align-items: center; gap: 10px; }
+  .num-icon { font-size: 1.3rem; }
+  .num-text a { text-decoration: none; color: var(--deep-blue); font-weight: 700; font-size: 1rem; }
+  .num-text a:hover { color: var(--pine-green); }
+  .num-text span { display: block; font-size: 0.7rem; color: var(--text-grey); }
+  .num-actions { display: flex; gap: 0.5rem; }
+  .btn-call { display: inline-flex; align-items: center; gap: 5px; background: var(--mid-blue); color: var(--white); padding: 7px 14px; border-radius: 8px; font-size: 0.75rem; font-weight: 600; text-decoration: none; transition: all 0.3s; }
+  .btn-call:hover { background: var(--deep-blue); transform: translateY(-1px); }
+  .btn-wa { display: inline-flex; align-items: center; gap: 5px; background: #25D366; color: var(--white); padding: 7px 14px; border-radius: 8px; font-size: 0.75rem; font-weight: 600; text-decoration: none; transition: all 0.3s; }
+  .btn-wa:hover { background: #1da851; transform: translateY(-1px); }
+  .social-links { display: flex; flex-direction: column; gap: 0.8rem; }
+  .social-link { display: flex; align-items: center; gap: 12px; background: var(--off-white); border-radius: 12px; padding: 0.9rem 1.2rem; text-decoration: none; color: var(--deep-blue); border: 1px solid rgba(13,27,42,0.07); font-weight: 600; font-size: 0.85rem; transition: all 0.3s; }
+  .social-link:hover { transform: translateX(4px); box-shadow: var(--shadow); }
+  .social-link .social-icon { font-size: 1.4rem; }
+  .social-link .social-desc { font-size: 0.7rem; color: var(--text-grey); font-weight: 400; display: block; }
+  .contact-form-wrap { background: var(--off-white); border-radius: 20px; padding: 2.5rem; box-shadow: var(--shadow); border: 1px solid rgba(13,27,42,0.07); }
+  .contact-form-wrap h3 { font-size: 1.3rem; font-weight: 700; color: var(--deep-blue); margin-bottom: 0.4rem; }
+  .contact-form-wrap > p { color: var(--text-grey); font-size: 0.85rem; margin-bottom: 1.5rem; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .form-group { display: flex; flex-direction: column; gap: 5px; margin-bottom: 1rem; }
+  .form-group label { font-size: 0.8rem; font-weight: 600; color: var(--deep-blue); }
+  .form-group input, .form-group select, .form-group textarea { padding: 10px 14px; border: 1.5px solid rgba(13,27,42,0.12); border-radius: 10px; font-size: 0.88rem; font-family: 'Poppins', sans-serif; color: var(--text-dark); background: var(--white); transition: border-color 0.3s, box-shadow 0.3s; outline: none; }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--pine-green); box-shadow: 0 0 0 3px rgba(45,90,61,0.1); }
+  .form-group textarea { resize: vertical; min-height: 90px; }
+  .btn-submit { width: 100%; padding: 13px; border-radius: 12px; background: linear-gradient(135deg, var(--pine-green), var(--mid-blue)); color: var(--white); font-weight: 700; font-size: 0.95rem; border: none; cursor: pointer; transition: all 0.3s; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: 'Poppins', sans-serif; }
+  .btn-submit:hover { opacity: 0.9; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(45,90,61,0.3); }
+  .form-success { display: none; background: rgba(45,90,61,0.1); border: 1px solid rgba(45,90,61,0.3); border-radius: 10px; padding: 1rem; text-align: center; color: var(--pine-green); font-weight: 600; font-size: 0.9rem; margin-top: 1rem; }
+
+  /* MAP */
+  #map-section { background: var(--off-white); padding: 70px 5%; }
+  .map-container { max-width: 1200px; margin: 0 auto; }
+  .map-header { text-align: center; margin-bottom: 2rem; }
+  .map-frame-wrap { border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-hover); border: 3px solid rgba(201,168,76,0.3); position: relative; }
+  .map-frame-wrap iframe { width: 100%; height: 420px; border: none; display: block; }
+  .map-overlay-badge { position: absolute; top: 16px; left: 16px; z-index: 10; background: rgba(13,27,42,0.88); backdrop-filter: blur(8px); color: var(--white); padding: 8px 16px; border-radius: 30px; font-size: 0.8rem; font-weight: 600; display: flex; align-items: center; gap: 6px; border: 1px solid rgba(201,168,76,0.3); }
+  .map-open-link { display: block; text-align: center; margin-top: 1.2rem; }
+  .map-open-link a { display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: var(--deep-blue); padding: 12px 28px; border-radius: 30px; font-weight: 700; font-size: 0.88rem; text-decoration: none; transition: all 0.3s; }
+  .map-open-link a:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(201,168,76,0.4); }
+
+  /* FOOTER */
+  footer { background: var(--deep-blue); color: rgba(255,255,255,0.8); padding: 60px 5% 30px; }
+  .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 2.5rem; max-width: 1200px; margin: 0 auto; padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,0.1); }
+  .footer-logo { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--white); font-weight: 700; margin-bottom: 0.3rem; line-height: 1.3; }
+  .footer-logo span { color: var(--gold-light); }
+  .footer-tagline { font-size: 0.75rem; color: var(--gold); letter-spacing: 1px; margin-bottom: 1rem; }
+  .footer-desc { font-size: 0.82rem; line-height: 1.7; color: rgba(255,255,255,0.6); margin-bottom: 1.2rem; }
+  .footer-social { display: flex; gap: 0.6rem; }
+  .footer-soc-btn { width: 36px; height: 36px; border-radius: 8px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12); display: flex; align-items: center; justify-content: center; font-size: 1rem; text-decoration: none; color: rgba(255,255,255,0.8); transition: all 0.3s; }
+  .footer-soc-btn:hover { background: var(--gold); border-color: var(--gold); color: var(--deep-blue); }
+  .footer-col h4 { color: var(--white); font-size: 0.9rem; font-weight: 700; margin-bottom: 1.2rem; position: relative; padding-bottom: 0.7rem; }
+  .footer-col h4::after { content: ''; position: absolute; bottom: 0; left: 0; width: 30px; height: 2px; background: var(--gold); }
+  .footer-links { list-style: none; }
+  .footer-links li { margin-bottom: 0.6rem; }
+  .footer-links a { text-decoration: none; color: rgba(255,255,255,0.6); font-size: 0.82rem; transition: all 0.3s; display: flex; align-items: center; gap: 5px; }
+  .footer-links a:hover { color: var(--gold-light); padding-left: 4px; }
+  .footer-contact-list { list-style: none; }
+  .footer-contact-list li { color: rgba(255,255,255,0.6); font-size: 0.82rem; margin-bottom: 0.6rem; display: flex; align-items: center; gap: 8px; }
+  .footer-contact-list a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.3s; }
+  .footer-contact-list a:hover { color: var(--gold-light); }
+  .footer-bottom { max-width: 1200px; margin: 0 auto; padding-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.8rem; }
+  .footer-copy { font-size: 0.78rem; color: rgba(255,255,255,0.45); }
+  .footer-made { font-size: 0.78rem; color: rgba(255,255,255,0.4); }
+
+  /* FLOATING WA */
+  .wa-float { position: fixed; bottom: 28px; right: 28px; z-index: 999; width: 56px; height: 56px; border-radius: 50%; background: #25D366; box-shadow: 0 4px 20px rgba(37,211,102,0.4); display: flex; align-items: center; justify-content: center; font-size: 1.6rem; text-decoration: none; transition: all 0.3s; animation: waFloat 3s ease-in-out infinite; }
+  .wa-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
+  @keyframes waFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+  .wa-float-tooltip { position: absolute; right: 66px; background: var(--deep-blue); color: var(--white); padding: 6px 12px; border-radius: 8px; font-size: 0.75rem; font-weight: 600; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+  .wa-float-tooltip::after { content: ''; position: absolute; right: -5px; top: 50%; transform: translateY(-50%); border-left: 5px solid var(--deep-blue); border-top: 5px solid transparent; border-bottom: 5px solid transparent; }
+  .wa-float:hover .wa-float-tooltip { opacity: 1; }
+
+  /* ANIMATIONS */
+  .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s, transform 0.6s; }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+  .fade-in-delay-1 { transition-delay: 0.1s; }
+  .fade-in-delay-2 { transition-delay: 0.2s; }
+  .fade-in-delay-3 { transition-delay: 0.3s; }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+    .gallery-item:nth-child(1) { grid-column: 1 / 3; }
+    .gallery-item:nth-child(6) { grid-column: 1 / 3; }
+    .form-row { grid-template-columns: 1fr; }
+    .map-frame-wrap iframe { height: 320px; }
+  }
+  @media (max-width: 600px) {
+    section { padding: 70px 4%; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+    .hero-buttons { flex-direction: column; align-items: center; }
+    .vehicles-grid { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: 1fr; grid-template-rows: auto; }
+    .gallery-item:nth-child(1), .gallery-item:nth-child(6) { grid-column: 1; }
+    .gallery-item { height: 220px; }
+    .map-frame-wrap iframe { height: 260px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <span class="nav-logo-icon">🏔</span>
+    <div class="nav-logo-text">
+      <span>Shree Tirupati Balaji</span>
+      <span>Tours & Travels</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#destinations">Destinations</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#vehicles">Vehicles</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact" class="nav-cta">Book Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#hero">🏠 Home</a>
+  <a href="#about">📖 About Us</a>
+  <a href="#destinations">📍 Destinations</a>
+  <a href="#services">🗺 Services</a>
+  <a href="#vehicles">🚗 Vehicles</a>
+  <a href="#why">⭐ Why Us</a>
+  <a href="#gallery">🖼 Gallery</a>
+  <a href="#testimonials">💬 Reviews</a>
+  <a href="#contact">📞 Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-mountains"></div>
+  <div class="hero-bg"></div>
+  <div class="hero-sun"></div>
+  <div class="prayer-flags">
+    <div style="display:flex;gap:0">
+      <div class="flag" style="background:#1565C0"></div><div class="flag" style="background:#fff"></div>
+      <div class="flag" style="background:#C62828"></div><div class="flag" style="background:#2E7D32"></div>
+      <div class="flag" style="background:#F9A825"></div><div class="flag" style="background:#1565C0"></div>
+      <div class="flag" style="background:#fff"></div><div class="flag" style="background:#C62828"></div>
+      <div class="flag" style="background:#2E7D32"></div><div class="flag" style="background:#F9A825"></div>
+      <div class="flag" style="background:#1565C0"></div><div class="flag" style="background:#fff"></div>
+    </div>
+  </div>
+  <svg class="hero-mountains-svg" viewBox="0 0 1440 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="height:300px">
+    <path d="M0,300 L0,200 L80,140 L160,170 L240,100 L320,130 L400,60 L480,95 L560,40 L640,80 L720,20 L800,65 L880,30 L960,70 L1040,45 L1120,90 L1200,55 L1280,110 L1360,80 L1440,120 L1440,300 Z" fill="rgba(45,90,61,0.4)"/>
+    <path d="M0,300 L0,240 L120,180 L200,210 L300,155 L400,175 L500,120 L580,145 L660,110 L740,130 L840,90 L920,115 L1000,80 L1080,105 L1160,125 L1240,100 L1320,140 L1440,160 L1440,300 Z" fill="rgba(27,58,92,0.5)"/>
+    <path d="M0,300 L0,265 L160,220 L240,245 L360,200 L440,225 L540,185 L620,210 L720,170 L820,200 L920,175 L1020,195 L1120,165 L1220,195 L1320,180 L1440,210 L1440,300 Z" fill="rgba(13,27,42,0.7)"/>
+    <path d="M0,300 L0,280 L200,255 L400,265 L600,245 L800,260 L1000,248 L1200,255 L1440,270 L1440,300 Z" fill="rgba(13,27,42,0.9)"/>
+  </svg>
+  <div class="mist-layer"></div>
+  <div class="hero-content">
+    <div class="hero-badge">✨ Darjeeling, West Bengal, India</div>
+    <p class="hero-subtitle">Established Tours & Travels</p>
+    <h1 class="hero-title">Shree Tirupati Balaji<br><span>Tours & Travels</span></h1>
+    <p class="hero-tagline">"Explore the Queen of Hills with Comfort & Trust"</p>
+    <div class="hero-buttons">
+      <a href="#contact" class="btn-primary">🗺 Book Your Trip</a>
+      <a href="#contact" class="btn-secondary">📞 Contact Us</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>SCROLL</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="fade-in">
+      <div class="about-visual-main">
+        <div class="about-emoji-grid">
+          <div class="about-emoji-item">🏔<p>Himalayas</p></div>
+          <div class="about-emoji-item">🌅<p>Tiger Hill</p></div>
+          <div class="about-emoji-item">🍵<p>Tea Gardens</p></div>
+          <div class="about-emoji-item">🚂<p>Toy Train</p></div>
+          <div class="about-emoji-item">🏯<p>Monasteries</p></div>
+          <div class="about-emoji-item">🦁<p>Wildlife</p></div>
+        </div>
+        <div class="about-badge-strip">
+          <span class="about-badge">Darjeeling Expert</span>
+          <span class="about-badge">Local Knowledge</span>
+          <span class="about-badge">Trusted Service</span>
+        </div>
+      </div>
+      <div class="about-stats">
+        <div class="stat"><div class="stat-num">500<span>+</span></div><div class="stat-lbl">Happy Travellers</div></div>
+        <div class="stat"><div class="stat-num">15<span>+</span></div><div class="stat-lbl">Destinations</div></div>
+        <div class="stat"><div class="stat-num">24<span>/7</span></div><div class="stat-lbl">Support</div></div>
+        <div class="stat"><div class="stat-num">100<span>%</span></div><div class="stat-lbl">Satisfaction</div></div>
+      </div>
+    </div>
+    <div class="about-text fade-in fade-in-delay-2">
+      <div class="section-label">About Us</div>
+      <h2 class="section-title">Your Trusted <span>Hill Travel</span> Partner</h2>
+      <p>Welcome to <strong>Shree Tirupati Balaji Tours & Travels</strong> — a premier travel company rooted in the heart of Darjeeling, the Queen of Hills. We are passionate local experts dedicated to crafting unforgettable journeys through the majestic Himalayan landscapes of West Bengal and Sikkim.</p>
+      <p>With deep local knowledge and years of hands-on experience navigating breathtaking terrains — from the misty forests of Jhalong to the river banks of Bindu, from Samsing's tea estates to the wildlife corridors of Dooars — we bring you travel experiences that go beyond the ordinary.</p>
+      <p>Our commitment: <strong>safe, comfortable, and personalized travel</strong> that fits your needs and budget. Whether it's a family vacation, a group adventure, or a spiritual journey, we make every trip a cherished memory.</p>
+      <div class="about-owner">
+        <div class="owner-avatar">👨‍💼</div>
+        <div class="owner-info">
+          <h4>Gitesh Sharma</h4>
+          <span>Founder & Director</span>
+          <p>Darjeeling's Local Travel Expert</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section id="destinations">
+  <div class="dest-header fade-in">
+    <div class="section-label" style="justify-content:center">Destinations</div>
+    <h2 class="section-title">Places We <span>Cover</span></h2>
+    <p class="section-subtitle" style="margin:0 auto">From the iconic hills of Darjeeling to the hidden gems of Dooars — we take you everywhere with comfort and local expertise.</p>
+  </div>
+  <div class="dest-tabs fade-in">
+    <button class="dest-tab active" onclick="switchTab(event,'dooars')">🌿 Dooars & Jhalong</button>
+    <button class="dest-tab" onclick="switchTab(event,'darjeeling')">🏔 Darjeeling Hills</button>
+    <button class="dest-tab" onclick="switchTab(event,'sikkim')">🏯 Sikkim</button>
+    <button class="dest-tab" onclick="switchTab(event,'transit')">🚉 Transit Points</button>
+  </div>
+  <div class="dest-panel active" id="panel-dooars">
+    <div class="dest-grid">
+      <div class="dest-card fade-in">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#1a4a1e,#2d5a0d)">🏕</div></div>
+        <div class="dest-body"><h4>Jhalong</h4><p>A serene village on the banks of Jaldhaka river, surrounded by dense forests and misty mountains.</p><span class="dest-tag">Nature Retreat</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-1">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#0d3a1a,#1a5c2a)">🌊</div></div>
+        <div class="dest-body"><h4>Bindu</h4><p>The last village of West Bengal at the Indo-Bhutan border, where the Jaldhaka river enters India.</p><span class="dest-tag">Border Village</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-2">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#1a3a0d,#2d5a1a)">🌳</div></div>
+        <div class="dest-body"><h4>Dalgaon</h4><p>A peaceful hamlet amidst tea gardens and forest corridors, perfect for nature lovers and birdwatchers.</p><span class="dest-tag">Tea Gardens</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-3">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#2a4a0a,#3d6a1a)">🐘</div></div>
+        <div class="dest-body"><h4>Toade Rango Forest</h4><p>Dense forest reserve teeming with wildlife, offering thrilling jungle safaris and nature walks.</p><span class="dest-tag">Wildlife Safari</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-1">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#1a4a2a,#2a6a3a)">🍵</div></div>
+        <div class="dest-body"><h4>Samsing</h4><p>Famous for its tea estates, orange orchards, and stunning views of the Himalayan foothills.</p><span class="dest-tag">Eco Tourism</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-2">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#0a3a0a,#1a5a1a)">🦜</div></div>
+        <div class="dest-body"><h4>Paren</h4><p>A hidden riverside gem nestled between Jhalong and Bindu with untouched natural beauty.</p><span class="dest-tag">Hidden Gem</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="dest-panel" id="panel-darjeeling">
+    <div class="dest-grid">
+      <div class="dest-card fade-in">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#1a2a5c,#2a3a7a)">🌅</div></div>
+        <div class="dest-body"><h4>Tiger Hill</h4><p>World-famous sunrise viewpoint offering golden views of Kanchenjunga and Mt. Everest on clear days.</p><span class="dest-tag">Must Visit</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-1">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#3a1a1a,#5a2a2a)">🚂</div></div>
+        <div class="dest-body"><h4>Batasia Loop</h4><p>Iconic spiral railway loop of the Darjeeling Himalayan Railway with panoramic Himalayan views.</p><span class="dest-tag">Heritage</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-2">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#1a3a5c,#2a4a6a)">🍵</div></div>
+        <div class="dest-body"><h4>Tea Gardens</h4><p>Explore the famous Happy Valley and Glenburn tea estates with guided factory tours and tea tasting.</p><span class="dest-tag">Experience</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-3">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#2a1a5c,#3a2a7a)">🏯</div></div>
+        <div class="dest-body"><h4>Ghoom Monastery</h4><p>The oldest monastery in Darjeeling, housing a magnificent 15-foot statue of Maitreya Buddha.</p><span class="dest-tag">Spiritual</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-1">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#1a4a3a,#2a6a5a)">🌿</div></div>
+        <div class="dest-body"><h4>Rock Garden</h4><p>Beautiful terraced garden built around a waterfall cascade amid lush greenery and mountain air.</p><span class="dest-tag">Nature</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-2">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#3a2a1a,#5a3a2a)">⛰</div></div>
+        <div class="dest-body"><h4>Mirik & Kalimpong</h4><p>Scenic lake town and vibrant hill station offering stunning mountain views and local culture.</p><span class="dest-tag">Nearby</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="dest-panel" id="panel-sikkim">
+    <div class="dest-grid">
+      <div class="dest-card fade-in">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#1a1a5c,#2a2a7a)">❄️</div></div>
+        <div class="dest-body"><h4>Tsomgo Lake</h4><p>Sacred glacial lake at 12,310 ft, surrounded by snow-capped peaks — a mesmerizing Sikkim highlight.</p><span class="dest-tag">High Altitude</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-1">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#1a3a5c,#2a5a7a)">🏔</div></div>
+        <div class="dest-body"><h4>Nathula Pass</h4><p>Historic Indo-China border pass at 14,140 ft — one of the highest motorable roads in the world.</p><span class="dest-tag">Permit Required</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-2">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#3a1a5c,#5a2a7a)">🏯</div></div>
+        <div class="dest-body"><h4>Rumtek Monastery</h4><p>One of the largest and most important monasteries in Sikkim, a center of Kagyu Buddhism.</p><span class="dest-tag">Spiritual</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-3">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#1a5c3a,#2a7a5a)">🌸</div></div>
+        <div class="dest-body"><h4>Yumthang Valley</h4><p>The Valley of Flowers in North Sikkim, blooming with rhododendrons against a stunning mountain backdrop.</p><span class="dest-tag">Scenic</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-1">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#2a3a5c,#3a5a7a)">🏙</div></div>
+        <div class="dest-body"><h4>Gangtok City</h4><p>Capital of Sikkim with MG Road, cable cars, local markets, and iconic views of Kanchenjunga.</p><span class="dest-tag">City Tour</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-2">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#1a4a5c,#2a6a7a)">🏞</div></div>
+        <div class="dest-body"><h4>Pelling & Ravangla</h4><p>Stunning viewpoints in West Sikkim offering breathtaking Kanchenjunga panoramas and Buddhist sites.</p><span class="dest-tag">Panoramic Views</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="dest-panel" id="panel-transit">
+    <div class="dest-grid" style="max-width:700px;margin:0 auto">
+      <div class="dest-card fade-in">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#1b3a5c,#2d5a3d)">🚉</div></div>
+        <div class="dest-body"><h4>New Jalpaiguri (NJP)</h4><p>Major railway junction serving as the gateway to Darjeeling, Sikkim, and Dooars. We offer pickup & drop.</p><span class="dest-tag">Railway Junction</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-1">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#2d3a1a,#3d5a2a)">✈️</div></div>
+        <div class="dest-body"><h4>Siliguri & Bagdogra</h4><p>Gateway city and airport for the entire North Bengal and Sikkim region. Direct pickup available 24/7.</p><span class="dest-tag">Airport & City</span></div>
+      </div>
+      <div class="dest-card fade-in fade-in-delay-2">
+        <div class="dest-img"><div class="dest-img-fallback" style="background:linear-gradient(135deg,#3a1a2d,#5a2a4a)">🚌</div></div>
+        <div class="dest-body"><h4>Darjeeling Town</h4><p>The iconic Queen of Hills — starting point for most tours. Local transfers, taxi, and full-day hire available.</p><span class="dest-tag">Base Location</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="services-header fade-in">
+    <div class="section-label" style="justify-content:center">Our Services</div>
+    <h2 class="section-title">What We <span>Offer</span></h2>
+    <p class="section-subtitle" style="margin:0 auto">From sightseeing tours to customized holiday packages, we cover everything for an extraordinary travel experience across the Eastern Himalayas.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card fade-in">
+      <div class="service-icon">🏔</div>
+      <h3>Darjeeling Sightseeing</h3>
+      <p>Tiger Hill sunrise, Batasia Loop, Himalayan Mountaineering Institute, Rock Garden, Tea Gardens, and more iconic spots.</p>
+      <span class="service-tag">Most Popular</span>
+    </div>
+    <div class="service-card fade-in fade-in-delay-1">
+      <div class="service-icon">🏯</div>
+      <h3>Gangtok & Sikkim Packages</h3>
+      <p>Discover Sikkim with Gangtok sightseeing, Tsomgo Lake, Nathula Pass, Rumtek Monastery, and Yumthang Valley.</p>
+      <span class="service-tag">2–5 Days</span>
+    </div>
+    <div class="service-card fade-in fade-in-delay-2">
+      <div class="service-icon">🌿</div>
+      <h3>Dooars & Jhalong Tours</h3>
+      <p>Jhalong, Bindu, Paren, Dalgaon, Samsing, Toade Rango Forest — explore the magical Dooars jungle belt in style.</p>
+      <span class="service-tag">Adventure</span>
+    </div>
+    <div class="service-card fade-in fade-in-delay-3">
+      <div class="service-icon">📦</div>
+      <h3>Customized Packages</h3>
+      <p>Tailor-made holiday packages designed around your preferences, timeline, and budget. Your dream trip, your way.</p>
+      <span class="service-tag">Personalized</span>
+    </div>
+    <div class="service-card fade-in fade-in-delay-1">
+      <div class="service-icon">🚗</div>
+      <h3>Car Rental Services</h3>
+      <p>Comfortable, well-maintained Bolero, Wagon R, and Innova Crysta with experienced local drivers for hill travel.</p>
+      <span class="service-tag">On Demand</span>
+    </div>
+    <div class="service-card fade-in fade-in-delay-2">
+      <div class="service-icon">👨‍👩‍👧‍👦</div>
+      <h3>Group & Family Tours</h3>
+      <p>Organized tours with comfortable accommodations, guided excursions, and special arrangements for all group sizes.</p>
+      <span class="service-tag">Group Discounts</span>
+    </div>
+    <div class="service-card fade-in fade-in-delay-3">
+      <div class="service-icon">🚉</div>
+      <h3>NJP / Siliguri Pickup</h3>
+      <p>Convenient pickup and drop services from NJP railway station, Bagdogra airport, and Siliguri city — available 24/7.</p>
+      <span class="service-tag">24/7 Available</span>
+    </div>
+    <div class="service-card fade-in fade-in-delay-1">
+      <div class="service-icon">🙏</div>
+      <h3>Spiritual Tours</h3>
+      <p>Visit ancient monasteries, Ghoom, Rumtek, Pemayangtse, and sacred temples across Darjeeling and Sikkim.</p>
+      <span class="service-tag">Spiritual</span>
+    </div>
+  </div>
+</section>
+
+<!-- VEHICLES -->
+<section id="vehicles">
+  <div class="vehicles-header fade-in">
+    <div class="section-label" style="justify-content:center">Our Fleet</div>
+    <h2 class="section-title">Our <span>Vehicles</span></h2>
+    <p class="section-subtitle" style="margin:0 auto">A modern, well-serviced fleet perfect for navigating the winding mountain roads of Darjeeling, Sikkim, and Dooars with maximum comfort and safety.</p>
+  </div>
+  <div class="vehicles-grid">
+    <div class="vehicle-card fade-in">
+      <div class="vehicle-top" style="background:linear-gradient(135deg,#1b3a5c,#0d1b2a)">
+        <span class="vehicle-emoji">🛻</span>
+        <h3>Mahindra Bolero</h3>
+        <span class="vehicle-type">Rugged Hill Utility Vehicle</span>
+      </div>
+      <div class="vehicle-body">
+        <span class="vehicle-badge" style="background:rgba(201,168,76,0.15);color:var(--gold)">⭐ Best for Hills</span>
+        <div class="vehicle-specs">
+          <div class="spec-item"><span class="spec-icon">👥</span><span class="spec-val">7 Seater</span><span class="spec-lbl">Capacity</span></div>
+          <div class="spec-item"><span class="spec-icon">🏔</span><span class="spec-val">4WD</span><span class="spec-lbl">Drive</span></div>
+          <div class="spec-item"><span class="spec-icon">🧳</span><span class="spec-val">Large</span><span class="spec-lbl">Boot Space</span></div>
+          <div class="spec-item"><span class="spec-icon">⛽</span><span class="spec-val">Diesel</span><span class="spec-lbl">Fuel</span></div>
+        </div>
+        <ul class="vehicle-features">
+          <li>Ideal for rugged mountain terrain</li>
+          <li>Spacious seating for family groups</li>
+          <li>Strong performance on steep roads</li>
+          <li>Experienced hill-route driver</li>
+          <li>Perfect for Dooars jungle trails</li>
+        </ul>
+        <a href="#contact" class="vehicle-btn" style="background:linear-gradient(135deg,#1b3a5c,#2d5a3d)">📞 Book This Vehicle</a>
+      </div>
+    </div>
+    <div class="vehicle-card fade-in fade-in-delay-1">
+      <div class="vehicle-top" style="background:linear-gradient(135deg,#2d5a3d,#1a3a1a)">
+        <span class="vehicle-emoji">🚗</span>
+        <h3>Maruti Wagon R</h3>
+        <span class="vehicle-type">Compact City & Hill Car</span>
+      </div>
+      <div class="vehicle-body">
+        <span class="vehicle-badge" style="background:rgba(45,90,61,0.15);color:var(--pine-green)">💰 Budget Friendly</span>
+        <div class="vehicle-specs">
+          <div class="spec-item"><span class="spec-icon">👥</span><span class="spec-val">4 Seater</span><span class="spec-lbl">Capacity</span></div>
+          <div class="spec-item"><span class="spec-icon">⚡</span><span class="spec-val">Petrol/CNG</span><span class="spec-lbl">Fuel</span></div>
+          <div class="spec-item"><span class="spec-icon">❄️</span><span class="spec-val">Full AC</span><span class="spec-lbl">Comfort</span></div>
+          <div class="spec-item"><span class="spec-icon">🛣</span><span class="spec-val">City+Hills</span><span class="spec-lbl">Usage</span></div>
+        </div>
+        <ul class="vehicle-features">
+          <li>Great for couples & small families</li>
+          <li>Fuel-efficient & economical</li>
+          <li>Comfortable for city transfers</li>
+          <li>NJP / Siliguri to Darjeeling runs</li>
+          <li>Affordable daily hire rates</li>
+        </ul>
+        <a href="#contact" class="vehicle-btn" style="background:linear-gradient(135deg,#2d5a3d,#1b3a5c)">📞 Book This Vehicle</a>
+      </div>
+    </div>
+    <div class="vehicle-card fade-in fade-in-delay-2">
+      <div class="vehicle-top" style="background:linear-gradient(135deg,#6a4a0a,#3a2a05)">
+        <span class="vehicle-emoji">🚙</span>
+        <h3>Toyota Innova Crysta</h3>
+        <span class="vehicle-type">Premium 7-Seater MPV</span>
+      </div>
+      <div class="vehicle-body">
+        <span class="vehicle-badge" style="background:rgba(201,168,76,0.2);color:#8a6a10">💎 Premium Choice</span>
+        <div class="vehicle-specs">
+          <div class="spec-item"><span class="spec-icon">👥</span><span class="spec-val">7 Seater</span><span class="spec-lbl">Capacity</span></div>
+          <div class="spec-item"><span class="spec-icon">❄️</span><span class="spec-val">Dual AC</span><span class="spec-lbl">Climate</span></div>
+          <div class="spec-item"><span class="spec-icon">🧳</span><span class="spec-val">XL Boot</span><span class="spec-lbl">Luggage</span></div>
+          <div class="spec-item"><span class="spec-icon">⭐</span><span class="spec-val">Luxury</span><span class="spec-lbl">Comfort</span></div>
+        </div>
+        <ul class="vehicle-features">
+          <li>Premium comfort for long journeys</li>
+          <li>Powerful diesel engine for steep climbs</li>
+          <li>Ideal for families & corporate groups</li>
+          <li>Cushioned captain seats + rear AC</li>
+          <li>Best for Sikkim & long hill routes</li>
+        </ul>
+        <a href="#contact" class="vehicle-btn" style="background:linear-gradient(135deg,#8a6a10,#5a3a05)">📞 Book This Vehicle</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why">
+  <div class="why-header fade-in">
+    <div class="section-label" style="justify-content:center;color:var(--gold-light)">Why Us</div>
+    <h2 class="section-title">Why Choose <span style="color:var(--gold-light)">Shree Tirupati Balaji?</span></h2>
+    <p class="section-subtitle" style="color:rgba(255,255,255,0.65);margin:0 auto">We combine local expertise, genuine hospitality, and years of experience to deliver travel experiences that exceed your expectations.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card fade-in"><div class="why-icon">📍</div><h3>Local Darjeeling Experts</h3><p>Born and raised in Darjeeling, we know every hidden gem, every scenic road, and every seasonal secret of these hills.</p></div>
+    <div class="why-card fade-in fade-in-delay-1"><div class="why-icon">💰</div><h3>Affordable Packages</h3><p>Premium experiences at competitive prices. Transparent pricing with no hidden charges — value for every rupee.</p></div>
+    <div class="why-card fade-in fade-in-delay-2"><div class="why-icon">🕐</div><h3>24/7 Customer Support</h3><p>Always available before, during, and after your trip. Your safety and satisfaction is our top priority, round the clock.</p></div>
+    <div class="why-card fade-in fade-in-delay-3"><div class="why-icon">🚐</div><h3>Comfortable Vehicles</h3><p>Well-maintained Bolero, Wagon R, and Crysta vehicles — perfect for mountain terrain, comfort on every road.</p></div>
+    <div class="why-card fade-in fade-in-delay-1"><div class="why-icon">👨‍✈️</div><h3>Experienced Drivers</h3><p>Our professional drivers are experts on hill roads, ensuring smooth and safe navigation through all conditions.</p></div>
+    <div class="why-card fade-in fade-in-delay-2"><div class="why-icon">🛡</div><h3>Safe & Secure Travel</h3><p>Fully insured vehicles, verified accommodations, and emergency protocols in place. Your safety is never compromised.</p></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gallery-header fade-in">
+    <div class="section-label" style="justify-content:center;color:var(--gold-light)">Photo Gallery</div>
+    <h2 class="section-title">Glimpses of <span style="color:var(--gold-light)">Our Destinations</span></h2>
+    <p class="section-subtitle">From the misty Himalayan peaks to the lush Dooars jungle — every destination is a masterpiece of nature.</p>
+  </div>
+
+  <div class="gallery-grid fade-in">
+
+    <!-- 1: Tiger Hill Sunrise — spans 2 cols -->
+    <div class="gallery-item">
+      <div class="img-fallback" style="background:linear-gradient(135deg,#1a2a5c,#e8a020)">🌅</div>
+      <img src="https://ashmitatrek.com/wp-content/uploads/2022/01/Tiger-Hill-Sunrise-1.jpg"
+           alt="Tiger Hill Sunrise, Darjeeling"
+           onerror="this.style.display='none'">
+      <div class="gallery-label">
+        <h4>🌅 Tiger Hill Sunrise</h4>
+        <span>Darjeeling, West Bengal</span>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text"><h4>Tiger Hill Sunrise</h4><span>Most iconic sunrise in Darjeeling</span></div>
+      </div>
+    </div>
+
+    <!-- 2: Jhalong River Camp -->
+    <div class="gallery-item">
+      <div class="img-fallback" style="background:linear-gradient(135deg,#1a4a1e,#2d5a0d)">🏕</div>
+      <img src="https://content.jdmagicbox.com/v2/comp/kalimpong/i4/9999px354.x354.190516235433.v7i4/catalogue/jhalong-river-camp-jhalong-kalimpong-ZujanTq8Cn.jpg"
+           alt="Jhalong River Camp"
+           onerror="this.style.display='none'">
+      <div class="gallery-label">
+        <h4>🏕 Jhalong River Camp</h4>
+        <span>Jaldhaka, Dooars</span>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text"><h4>Jhalong River Camp</h4><span>Serene riverside retreat</span></div>
+      </div>
+    </div>
+
+    <!-- 3: Samsing Tea Estates -->
+    <div class="gallery-item">
+      <div class="img-fallback" style="background:linear-gradient(135deg,#2d5a1a,#3d7a2a)">🍵</div>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-c4Cbp8R5mu9GhVD1BFvgTqth9_gNfjdB3Q&s"
+           alt="Samsing Tea Estates"
+           onerror="this.style.display='none'">
+      <div class="gallery-label">
+        <h4>🍵 Samsing Tea Estates</h4>
+        <span>Samsing, Dooars</span>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text"><h4>Samsing Tea Estates</h4><span>Lush green tea gardens</span></div>
+      </div>
+    </div>
+
+    <!-- 4: Tsomgo Lake — spans 2 cols -->
+    <div class="gallery-item">
+      <div class="img-fallback" style="background:linear-gradient(135deg,#1a1a5c,#3a5a9a)">❄️</div>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeZ-IdlTgg3gRt_QxqcsSuiTtU0YkBScsKuQ&s"
+           alt="Tsomgo Lake, Sikkim"
+           onerror="this.style.display='none'">
+      <div class="gallery-label">
+        <h4>❄️ Tsomgo Lake</h4>
+        <span>Sikkim, 12,310 ft</span>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text"><h4>Tsomgo Lake, Sikkim</h4><span>Sacred glacial lake at high altitude</span></div>
+      </div>
+    </div>
+
+    <!-- 5: Bindu Border -->
+    <div class="gallery-item">
+      <div class="img-fallback" style="background:linear-gradient(135deg,#0d3a1a,#1a5c2a)">🌊</div>
+      <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/87/76/67/bindu-dam.jpg?w=1200&h=-1&s=1"
+           alt="Bindu Indo-Bhutan Border"
+           onerror="this.style.display='none'">
+      <div class="gallery-label">
+        <h4>🌊 Bindu</h4>
+        <span>Indo-Bhutan Border</span>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text"><h4>Bindu Dam</h4><span>Last village of West Bengal</span></div>
+      </div>
+    </div>
+
+    <!-- 6: Darjeeling Toy Train — spans 2 cols -->
+    <div class="gallery-item">
+      <div class="img-fallback" style="background:linear-gradient(135deg,#3a1a1a,#5a2a2a)">🚂</div>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhkBMEVXBAo9cB_A7zfXQzK4wYBUUnra17tA&s"
+           alt="Darjeeling Toy Train"
+           onerror="this.style.display='none'">
+      <div class="gallery-label">
+        <h4>🚂 Darjeeling Toy Train</h4>
+        <span>UNESCO Heritage Railway</span>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-overlay-text"><h4>Darjeeling Toy Train</h4><span>UNESCO World Heritage Railway</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="test-header fade-in">
+    <div class="section-label" style="justify-content:center">Testimonials</div>
+    <h2 class="section-title">What Our <span>Travellers Say</span></h2>
+    <p class="section-subtitle" style="margin:0 auto">Real experiences from real travellers who trusted us with their Himalayan journey.</p>
+  </div>
+  <div class="test-slider fade-in">
+    <div class="test-track" id="testTrack">
+      <div class="test-slide">
+        <div class="test-card">
+          <div class="test-quote">"</div>
+          <p class="test-text">Absolutely amazing experience! Gitesh ji arranged everything perfectly — from the Tiger Hill sunrise to the Jhalong forest stay. The Innova Crysta was super comfortable and the driver knew every scenic spot. Highly recommended!</p>
+          <div class="test-author">
+            <div class="test-avatar">👨</div>
+            <div class="test-author-info"><h4>Rajesh Agarwal</h4><span>Kolkata — Darjeeling + Jhalong Family Tour</span><div class="test-stars">★★★★★</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="test-slide">
+        <div class="test-card">
+          <div class="test-quote">"</div>
+          <p class="test-text">We visited Bindu and Samsing with Shree Tirupati Balaji — it was magical! The Bolero handled the jungle roads perfectly. Gitesh Sharma personally coordinated everything. The riverside stay at Paren was breathtaking!</p>
+          <div class="test-author">
+            <div class="test-avatar">👩</div>
+            <div class="test-author-info"><h4>Priya Chatterjee</h4><span>Kolkata — Dooars & Jhalong Tour</span><div class="test-stars">★★★★★</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="test-slide">
+        <div class="test-card">
+          <div class="test-quote">"</div>
+          <p class="test-text">Best travel agency in Darjeeling without a doubt. Very professional, quick on WhatsApp, and Gitesh Sharma personally made sure our group of 15 had everything we needed. Sikkim tour was flawlessly organised. Will book again!</p>
+          <div class="test-author">
+            <div class="test-avatar">👨</div>
+            <div class="test-author-info"><h4>Suresh Kumar</h4><span>Delhi — Group Sikkim Tour (15 Members)</span><div class="test-stars">★★★★★</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="test-slide">
+        <div class="test-card">
+          <div class="test-quote">"</div>
+          <p class="test-text">The Toade Rango Forest safari was breathtaking! We spotted elephants and amazing birds. The Bolero handled the forest trails perfectly. Shree Tirupati Balaji is trustworthy, affordable, and genuinely passionate about travel!</p>
+          <div class="test-author">
+            <div class="test-avatar">👩</div>
+            <div class="test-author-info"><h4>Ankita Sharma</h4><span>Hyderabad — Dooars Jungle Forest Tour</span><div class="test-stars">★★★★★</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="test-controls">
+      <button class="test-btn" id="testPrev">&#8249;</button>
+      <div class="test-dots" id="testDots"></div>
+      <button class="test-btn" id="testNext">&#8250;</button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div style="text-align:center;margin-bottom:3rem" class="fade-in">
+    <div class="section-label" style="justify-content:center">Contact Us</div>
+    <h2 class="section-title">Get in <span>Touch</span></h2>
+    <p class="section-subtitle" style="margin:0 auto">Ready to plan your dream Himalayan escape? Call us, WhatsApp us, or send a message. We'll respond within minutes!</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info fade-in">
+      <p>Our team is available 24/7 to help you plan the perfect trip across Darjeeling, Sikkim, and the beautiful Dooars region. Reach us on any of the numbers below:</p>
+      <div class="contact-numbers">
+        <div class="contact-num-card">
+          <div class="num-info"><span class="num-icon">📞</span><div class="num-text"><a href="tel:+916294548712">+91 62945 48712</a><span>Primary Contact — Gitesh Sharma</span></div></div>
+          <div class="num-actions"><a href="tel:+916294548712" class="btn-call">📞 Call</a><a href="https://wa.me/916294548712" target="_blank" class="btn-wa">💬 WhatsApp</a></div>
+        </div>
+        <div class="contact-num-card">
+          <div class="num-info"><span class="num-icon">📞</span><div class="num-text"><a href="tel:+918900552409">+91 89005 52409</a><span>Alternate Contact</span></div></div>
+          <div class="num-actions"><a href="tel:+918900552409" class="btn-call">📞 Call</a><a href="https://wa.me/918900552409" target="_blank" class="btn-wa">💬 WhatsApp</a></div>
+        </div>
+        <div class="contact-num-card">
+          <div class="num-info"><span class="num-icon">📞</span><div class="num-text"><a href="tel:+919932444984">+91 99324 44984</a><span>Booking Queries</span></div></div>
+          <div class="num-actions"><a href="tel:+919932444984" class="btn-call">📞 Call</a><a href="https://wa.me/919932444984" target="_blank" class="btn-wa">💬 WhatsApp</a></div>
+        </div>
+        <div class="contact-num-card">
+          <div class="num-info"><span class="num-icon">📞</span><div class="num-text"><a href="tel:+917797388816">+91 77973 88816</a><span>24/7 Support Line</span></div></div>
+          <div class="num-actions"><a href="tel:+917797388816" class="btn-call">📞 Call</a><a href="https://wa.me/917797388816" target="_blank" class="btn-wa">💬 WhatsApp</a></div>
+        </div>
+      </div>
+      <div class="social-links">
+        <a href="https://jsdl.in/RSL-AWY1748020552" target="_blank" class="social-link">
+          <span class="social-icon">📋</span>
+          <div><strong>View on Justdial</strong><span class="social-desc">Find our verified listing and reviews</span></div>
+          <span style="margin-left:auto;color:var(--gold)">→</span>
+        </a>
+        <a href="https://www.facebook.com/share/16baHQCiX9/" target="_blank" class="social-link">
+          <span class="social-icon">📘</span>
+          <div><strong>Visit Our Facebook Page</strong><span class="social-desc">Updates, photos & travel stories</span></div>
+          <span style="margin-left:auto;color:var(--gold)">→</span>
+        </a>
+        <a href="https://whatsapp.com/channel/0029VbCBPNO2Jl8CAZnbjE3A" target="_blank" class="social-link">
+          <span class="social-icon">📲</span>
+          <div><strong>Follow Our WhatsApp Channel</strong><span class="social-desc">Get exclusive deals & travel updates</span></div>
+          <span style="margin-left:auto;color:var(--gold)">→</span>
+        </a>
+      </div>
+    </div>
+    <div class="contact-form-wrap fade-in fade-in-delay-2">
+      <h3>✉️ Send Us an Inquiry</h3>
+      <p>Fill in your details and we'll plan the perfect itinerary for you!</p>
+      <form id="inquiryForm" onsubmit="submitForm(event)">
+        <div class="form-row">
+          <div class="form-group"><label>Your Name *</label><input type="text" placeholder="e.g. Rajesh Kumar" required></div>
+          <div class="form-group"><label>Phone Number *</label><input type="tel" placeholder="+91 XXXXX XXXXX" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Email Address</label><input type="email" placeholder="your@email.com"></div>
+          <div class="form-group"><label>No. of Travellers</label><input type="number" placeholder="e.g. 4" min="1"></div>
+        </div>
+        <div class="form-group">
+          <label>Destination *</label>
+          <select required>
+            <option value="">Select destination…</option>
+            <option>🏔 Darjeeling Sightseeing</option>
+            <option>🏯 Gangtok & Sikkim Tour</option>
+            <option>🌿 Jhalong & Bindu (Dooars)</option>
+            <option>🦜 Paren & Dalgaon Forest</option>
+            <option>🐘 Toade Rango Forest Safari</option>
+            <option>🍵 Samsing Tea Estate Tour</option>
+            <option>👨‍👩‍👧‍👦 Family / Group Tour</option>
+            <option>🚉 NJP / Siliguri Transfer</option>
+            <option>🚗 Car Rental Only</option>
+            <option>📦 Customized Package</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Preferred Vehicle</label>
+          <select>
+            <option value="">Select vehicle…</option>
+            <option>🛻 Mahindra Bolero (7 Seater)</option>
+            <option>🚗 Maruti Wagon R (4 Seater)</option>
+            <option>🚙 Toyota Innova Crysta (7 Seater Premium)</option>
+            <option>🤔 Help me choose</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Travel Date (From)</label><input type="date"></div>
+          <div class="form-group"><label>Travel Date (To)</label><input type="date"></div>
+        </div>
+        <div class="form-group"><label>Special Requirements</label><textarea placeholder="Any special requests, pickup location, preferences…"></textarea></div>
+        <button type="submit" class="btn-submit">🗺 Submit Inquiry →</button>
+        <div class="form-success" id="formSuccess">✅ Thank you! We'll call you back shortly to plan your perfect trip!</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<div id="map-section">
+  <div class="map-container">
+    <div class="map-header fade-in">
+      <div class="section-label" style="justify-content:center">Find Us</div>
+      <h2 class="section-title">We're Based in <span>Darjeeling</span></h2>
+      <p class="section-subtitle" style="margin:0 auto">Located in the heart of Darjeeling — easily reachable from NJP, Siliguri, and Bagdogra airport.</p>
+    </div>
+    <div class="map-frame-wrap fade-in" style="margin-top:2rem">
+      <div class="map-overlay-badge">📍 Shree Tirupati Balaji Tours & Travels — Darjeeling</div>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56756.86765846839!2d88.2232617!3d27.0410229!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39e42509978e08e9%3A0x84e14dc1a25f6a9a!2sDarjeeling%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Darjeeling Map">
+      </iframe>
+    </div>
+    <div class="map-open-link">
+      <a href="https://maps.app.goo.gl/m8V5BQYQJGaS97wy8?g_st=aw" target="_blank">📍 Open Our Exact Location in Google Maps →</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <p class="footer-logo">Shree Tirupati Balaji<br><span>Tours & Travels</span></p>
+      <p class="footer-tagline">🏔 Darjeeling, West Bengal, India</p>
+      <p class="footer-desc">Your most trusted travel partner in the Himalayan region. Expert-curated tours across Darjeeling, Sikkim, Jhalong, Bindu, Samsing, Dooars and beyond — with comfort, care, and deep local knowledge.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/share/16baHQCiX9/" target="_blank" class="footer-soc-btn">📘</a>
+        <a href="https://wa.me/916294548712" target="_blank" class="footer-soc-btn">💬</a>
+        <a href="https://whatsapp.com/channel/0029VbCBPNO2Jl8CAZnbjE3A" target="_blank" class="footer-soc-btn">📲</a>
+        <a href="https://jsdl.in/RSL-AWY1748020552" target="_blank" class="footer-soc-btn">📋</a>
+        <a href="https://maps.app.goo.gl/m8V5BQYQJGaS97wy8?g_st=aw" target="_blank" class="footer-soc-btn">📍</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="#hero">🏠 Home</a></li>
+        <li><a href="#about">📖 About Us</a></li>
+        <li><a href="#destinations">📍 Destinations</a></li>
+        <li><a href="#services">🗺 Services</a></li>
+        <li><a href="#vehicles">🚗 Our Vehicles</a></li>
+        <li><a href="#gallery">🖼 Gallery</a></li>
+        <li><a href="#contact">📞 Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Destinations</h4>
+      <ul class="footer-links">
+        <li><a href="#destinations">🏔 Darjeeling</a></li>
+        <li><a href="#destinations">🏯 Gangtok, Sikkim</a></li>
+        <li><a href="#destinations">🏕 Jhalong & Bindu</a></li>
+        <li><a href="#destinations">🦜 Paren & Dalgaon</a></li>
+        <li><a href="#destinations">🐘 Toade Rango Forest</a></li>
+        <li><a href="#destinations">🍵 Samsing</a></li>
+        <li><a href="#destinations">🚉 NJP / Siliguri</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Numbers</h4>
+      <ul class="footer-contact-list">
+        <li>📞 <a href="tel:+916294548712">+91 62945 48712</a></li>
+        <li>📞 <a href="tel:+918900552409">+91 89005 52409</a></li>
+        <li>📞 <a href="tel:+919932444984">+91 99324 44984</a></li>
+        <li>📞 <a href="tel:+917797388816">+91 77973 88816</a></li>
+        <li>📍 Darjeeling, West Bengal</li>
+        <li>🕐 Open 7 Days · 24/7 Support</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2026 Shree Tirupati Balaji Tours & Travels | All Rights Reserved</p>
+    <p class="footer-made">🏔 Made with ❤️ in Darjeeling | Gitesh Sharma</p>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/916294548712" target="_blank" class="wa-float" title="Chat on WhatsApp">
+  💬
+  <span class="wa-float-tooltip">Chat with us!</span>
+</a>
+
+<script>
+  // Navbar scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  // Hamburger
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+  mobileMenu.querySelectorAll('a').forEach(l => l.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+  // Fade-in observer
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Destination tabs
+  function switchTab(e, panelId) {
+    document.querySelectorAll('.dest-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.dest-panel').forEach(p => p.classList.remove('active'));
+    e.currentTarget.classList.add('active');
+    document.getElementById('panel-' + panelId).classList.add('active');
+  }
+
+  // Testimonial slider
+  let currentSlide = 0;
+  const track = document.getElementById('testTrack');
+  const slides = track.querySelectorAll('.test-slide');
+  const dotsContainer = document.getElementById('testDots');
+  const total = slides.length;
+  slides.forEach((_, i) => {
+    const dot = document.createElement('button');
+    dot.className = 'test-dot' + (i === 0 ? ' active' : '');
+    dot.addEventListener('click', () => goTo(i));
+    dotsContainer.appendChild(dot);
+  });
+  function goTo(n) {
+    currentSlide = (n + total) % total;
+    track.style.transform = `translateX(-${currentSlide * 100}%)`;
+    dotsContainer.querySelectorAll('.test-dot').forEach((d, i) => d.classList.toggle('active', i === currentSlide));
+  }
+  document.getElementById('testPrev').addEventListener('click', () => goTo(currentSlide - 1));
+  document.getElementById('testNext').addEventListener('click', () => goTo(currentSlide + 1));
+  setInterval(() => goTo(currentSlide + 1), 5000);
+
+  // Form
+  function submitForm(e) {
+    e.preventDefault();
+    const s = document.getElementById('formSuccess');
+    s.style.display = 'block';
+    e.target.reset();
+    setTimeout(() => { s.style.display = 'none'; }, 5000);
+  }
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - 70, behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
